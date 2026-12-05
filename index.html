@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechCraft Studio — Friendly Web Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span>TechCraft Studio</span>
+      </a>
+      <nav>
+        <a href="#media">Media</a>
+        <a href="#courses">Schedule</a>
+        <a href="#contact" class="nav-cta">Join Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="media" class="hero-card">
+      <span class="eyebrow">Welcome &amp; Greetings</span>
+      <h1>Web Development Workshop</h1>
+      <p class="subtitle">We are delighted to welcome you! Please explore our workspace photo, sample video, schedule table, and friendly registration form below.</p>
+
+      <div class="media-grid">
+        <figure>
+          <div class="media-frame">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+              alt="Laptop showing code on a desk"
+            />
+          </div>
+          <figcaption><strong>Photo:</strong> Bright front-end coding workspace.</figcaption>
+        </figure>
+
+        <figure>
+          <div class="media-frame">
+            <video controls preload="metadata">
+              <source
+                src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+                type="video/mp4"
+              />
+              Your browser does not support the HTML5 video tag.
+            </video>
+          </div>
+          <figcaption><strong>Video:</strong> Sample embedded HTML5 video player.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="courses">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Learning Plan</span>
+          <h2>Workshop Schedule</h2>
+        </div>
+        <span id="row-count" class="badge">4 sessions</span>
+      </div>
+
+      <div class="table-controls">
+        <input type="search" id="table-search" placeholder="Search by topic or level..." aria-label="Filter schedule" />
+      </div>
+
+      <div class="table-wrapper">
+        <table id="schedule-table">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Topic</th>
+              <th>Level</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Day 1</strong></td>
+              <td>Semantic HTML &amp; Accessibility</td>
+              <td><span class="level-tag beginner">Beginner</span></td>
+              <td>1.5 hrs</td>
+            </tr>
+            <tr>
+              <td><strong>Day 2</strong></td>
+              <td>Modern CSS Grid &amp; Flexbox</td>
+              <td><span class="level-tag beginner">Beginner</span></td>
+              <td>2 hrs</td>
+            </tr>
+            <tr>
+              <td><strong>Day 3</strong></td>
+              <td>JavaScript DOM &amp; Events</td>
+              <td><span class="level-tag intermediate">Intermediate</span></td>
+              <td>2 hrs</td>
+            </tr>
+            <tr>
+              <td><strong>Day 4</strong></td>
+              <td>Forms, Validation &amp; Deployment</td>
+              <td><span class="level-tag intermediate">Intermediate</span></td>
+              <td>1.5 hrs</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact">
+      <span class="eyebrow">Kind Registration</span>
+      <h2>Student Registration Form</h2>
+      <p class="subtitle">We would love to have you with us! Please share your details below and choose your preferred track.</p>
+
+      <form id="registration-form" novalidate>
+        <div class="form-row">
+          <div>
+            <label for="full-name">Full Name *</label>
+            <input type="text" id="full-name" name="fullName" placeholder="Please enter your full name" required />
+          </div>
+          <div>
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div>
+            <label for="track">Preferred Track</label>
+            <select id="track" name="track">
+              <option value="HTML & CSS">HTML &amp; CSS</option>
+              <option value="JavaScript">JavaScript</option>
+              <option value="Full Front-End">Full Front-End</option>
+            </select>
+          </div>
+          <div>
+            <label for="notes">Goals or Questions (Optional)</label>
+            <input type="text" id="notes" name="notes" placeholder="Share what you hope to learn..." />
+          </div>
+        </div>
+
+        <button type="submit">Send Registration</button>
+        <div id="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    Thank you for visiting! Crafted with care using HTML5, CSS3, and Vanilla JavaScript.
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
